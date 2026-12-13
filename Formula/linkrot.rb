@@ -7,19 +7,19 @@ class Linkrot < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/hans2103/linkrot/releases/download/v0.3.2/linkrot-darwin-arm64"
-      sha256 "e115ece125ab1a857230863b697ed4b124b95872cf709965d80fee2455dde4a0"
+      url "https://github.com/hans2103/linkrot/releases/download/v0.4.0/linkrot-darwin-arm64"
+      sha256 "e1b54d1af2886c566690ca5b00c8b7b603a8186c3cd0f7db5098c007021227e8"
     end
     on_intel do
-      url "https://github.com/hans2103/linkrot/releases/download/v0.3.2/linkrot-darwin-x64"
-      sha256 "c461fea91304ebb453172071a16268c2cc2a4281f71907a4f99c19efd54cc692"
+      url "https://github.com/hans2103/linkrot/releases/download/v0.4.0/linkrot-darwin-x64"
+      sha256 "1b8bb36437da0c7f3f121043394e994370f42dfa9b50209299f03a41f92a855e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/hans2103/linkrot/releases/download/v0.3.2/linkrot-linux-x64"
-      sha256 "ba8210c8777c8d8931e43086d4c661a8c7a4e4edb386b4db7b1b4d0f08c63034"
+      url "https://github.com/hans2103/linkrot/releases/download/v0.4.0/linkrot-linux-x64"
+      sha256 "bc2b52dc6e56c8babbaaeb20b11b0c5b960e924c058ff473895ed644fdbde760"
     end
   end
 
